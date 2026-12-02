@@ -7,7 +7,7 @@ content:
     label: Artikel
     type: collection
     path: content/posts
-    filename: "{year}-{month}-{day}-{slug}.md"
+    filename: "{year}-{month}-{day}-{primary}.md"
     view:
       fields: [title, date, draft, categories, views]
       sort: [date, desc]
@@ -16,42 +16,34 @@ content:
         label: Judul
         type: string
         required: true
-
       - name: date
         label: Tanggal
         type: date
         required: true
-
       - name: draft
         label: Draft
         type: boolean
         default: false
-
       - name: description
         label: Deskripsi
         type: text
         required: true
-
       - name: categories
         label: Kategori
         type: string
         list: true
-
       - name: tags
         label: Tags
         type: string
         list: true
-
       - name: views
         label: Jumlah Views
         type: number
         default: 0
-
       - name: comments
         label: Aktifkan Komentar
         type: boolean
         default: true
-
       - name: cover
         label: Gambar Cover
         type: object
@@ -63,7 +55,6 @@ content:
             label: Keterangan Foto (Caption)
             type: string
             required: false
-
       - name: body
         label: Isi Artikel
         type: rich-text
@@ -73,7 +64,7 @@ content:
     label: Halaman
     type: collection
     path: content/pages
-    filename: "{slug}.md"
+    filename: "{primary}.md"
     view:
       fields: [title, date, draft]
       sort: [title, asc]
@@ -82,25 +73,51 @@ content:
         label: Judul Halaman
         type: string
         required: true
-
       - name: date
         label: Tanggal
         type: date
         required: true
-
       - name: draft
         label: Draft
         type: boolean
         default: false
-
       - name: description
         label: Deskripsi
         type: text
-
       - name: body
         label: Isi Halaman
         type: rich-text
         required: true
+
+  - name: home
+    label: Beranda
+    type: file
+    path: content/_index.md
+    fields:
+      - name: title
+        type: string
+
+  - name: travelling_index
+    label: Indeks Travelling
+    type: file
+    path: content/travelling/_index.md
+    fields:
+      - name: title
+        type: string
+
+  - name: search
+    label: Pencarian
+    type: file
+    path: content/search.md
+    fields:
+      - name: title
+        type: string
+      - name: layout
+        type: string
+      - name: summary
+        type: string
+      - name: placeholder
+        type: string
 
   - name: site_settings
     label: Pengaturan Situs
@@ -109,7 +126,8 @@ content:
     fields:
       - name: menu
         label: Menu Footer
-        type: list
+        type: object
+        list: true
         default: []
         fields:
           - name: name
