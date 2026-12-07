@@ -19,7 +19,7 @@ cover:
 
 Koordinator Wilayah BGN Kabupaten Simeulue Elysa Wulandari di Simeulue, mengatakan dua SPPG tersebut berhenti beroperasi karena terkena sanksi atau suspend akibat laporan penggunaan dana harian (LPDH).
 
-"Saat ini ada dua SPPG di wilayah Kabupaten Simeulue yang berhenti beroperasi, karena terkena suspend LPDH" kata Elysa Wulandari, Senin.
+"Saat ini ada dua SPPG di wilayah Kabupaten Simeulue yang berhenti beroperasi, karena terkena suspend LPDH" kata Elysa Wulandari, Senin,07/12/2026.
 
 Elysa Wulandari menyebutkan dua SPPG yang operasionalnya terhenti tersebut, yakni SPPG Kecamatan Teupah Selatan, dan SPPG Awe Kecil, Kecamatan Teupah Barat, Simeulue.
 
