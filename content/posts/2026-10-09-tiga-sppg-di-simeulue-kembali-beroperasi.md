@@ -1,10 +1,9 @@
 ---
-title: "Tiga SPPG di Simeulue kembali beroperasi "
+title: "Tiga SPPG di Simeulue kembali beroperasi"
 date: 2026-10-09
 draft: false
 description: Redaksi
-categories:
-  - Daerah
+categories: Daerah
 views: 0
 comments: true
 cover:
