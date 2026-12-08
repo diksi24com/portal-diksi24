@@ -2,13 +2,16 @@
 title: "Tiga SPPG di Simeulue kembali beroperasi"
 date: 2026-10-09
 draft: false
-description: Redaksi
-categories: Daerah
+description: "Redaksi"
+author: Redaksi
+categories: ["Daerah"]
 views: 0
 comments: true
 cover:
-  image: /images/ssp-beroperasi.jpg
+  image: "/images/ssp-beroperasi.jpg"
 ---
+
+Simeulue (Diksi) - Badan Gizi Nasional menyatakan sebanyak tiga...
 Simeulue (Diksi) - Badan Gizi Nasional menyatakan sebanyak tiga Satuan Pemenuhan Gizi Nasional (SPPG) di Kabupaten Simeulue yang sempat berhenti beroperasi sementara kembali aktif melayani program Makan Bergizi Gratis (MBG) di kabupaten kepulauan itu.
 
 Koordinator Badan Gizi Nasional (BGN) Kabupaten Simeulue Elysa Wulandari, di Simeulue, mengatakan kembali beroperasinya SPPG yang berhenti sementara itu setelah setelah dana operasional ditransfer BGN Pusat.
