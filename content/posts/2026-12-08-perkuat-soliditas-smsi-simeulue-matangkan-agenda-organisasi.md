@@ -1,5 +1,5 @@
 ---
-title: Perkuat Soliditas, SMSI Simeulue Matangkan Agenda Organisasi.
+title: Perkuat Soliditas, SMSI Simeulue matangkan agenda organisasi
 date: 2026-12-08
 draft: false
 description: "Penulis: Redaksi"
