@@ -8,7 +8,7 @@ description: >-
 views: 0
 comments: true
 cover:
-  image: /images/file_0000000006608211900c8cf5de51983d-2.png
+  image: /images/Screenshot_2026_1209_121932-1.jpg
   caption: Foto. Wakil Bupati Simeulue, Nusar Amin, S.Pd
 ---
 ![](/images/file_0000000006608211900c8cf5de51983d.png)
