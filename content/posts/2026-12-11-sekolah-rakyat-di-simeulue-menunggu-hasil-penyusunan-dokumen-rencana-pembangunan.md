@@ -10,7 +10,7 @@ tags:
   - Daerah
   - Nasional
 views: 0
-comments: true
+comments: false
 cover:
   image: /images/Screenshot_2026_1210_150114.jpg
   caption: >-
