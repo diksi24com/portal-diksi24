@@ -3,6 +3,8 @@ title: Enam wilayah Simeulue dibidik jadi komunitas adat terpencil
 date: 2026-12-12
 draft: false
 description: "Penulis: Redaksi"
+categories:
+  - "Daerah "
 tags:
   - Desa
   - Daerah
