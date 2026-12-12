@@ -3,6 +3,8 @@ title: Kapolri copot dansat Brimob Polda Aceh
 date: 2026-12-07
 draft: false
 description: "Penulis: Redaksi"
+categories:
+  - Hukum
 tags:
   - Hukum
   - "Daerah "
