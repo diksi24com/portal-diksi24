@@ -5,6 +5,8 @@ title: >-
 date: 2026-12-06
 draft: false
 description: "Penulis: Redaksi"
+categories:
+  - Daerah
 tags:
   - "Daerah "
 views: 0
