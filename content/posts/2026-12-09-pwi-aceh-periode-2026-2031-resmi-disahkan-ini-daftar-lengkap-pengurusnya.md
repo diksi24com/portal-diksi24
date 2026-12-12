@@ -3,6 +3,8 @@ title: PWI Aceh periode 2026–2031 resmi disahkan, ini daftar lengkap pengurusn
 date: 2026-12-09
 draft: false
 description: "Penulis: Redaksi"
+categories:
+  - Politik
 tags:
   - Nasional
 views: 0
