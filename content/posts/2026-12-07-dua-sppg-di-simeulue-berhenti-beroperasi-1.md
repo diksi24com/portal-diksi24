@@ -4,6 +4,8 @@ date: 2026-12-08
 draft: false
 description: |
   Penulis: Redaksi
+categories:
+  - Daerah
 tags:
   - Daerah
   - Nasional
